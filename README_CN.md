@@ -59,4 +59,4 @@ cp SKILL.md ~/.openclaw/workspace-{name}/skills/project-playbook/SKILL.md
 
 ## 许可证
 
-MIT
+MITNC v1.0（`LicenseRef-MITNC-1.0`）。详见 [LICENSE](LICENSE) 以及 [MITNC v1.0 许可证原文](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。

@@ -55,4 +55,4 @@ Restart OpenClaw to load the skill.
 
 ## License
 
-MIT
+MITNC v1.0 (`LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) and the [MITNC v1.0 license text](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE).
